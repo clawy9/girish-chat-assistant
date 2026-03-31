@@ -1,0 +1,13 @@
+{
+  "name": "girish-portfolio-assistant",
+  "version": "1.0.0",
+  "description": "AI Portfolio Assistant for Girish Tryambake",
+  "scripts": {
+    "start": "bun run server.ts",
+    "dev": "bun --watch run server.ts"
+  },
+  "dependencies": {
+    "elysia": "latest",
+    "@elysiajs/cors": "latest"
+  }
+}
